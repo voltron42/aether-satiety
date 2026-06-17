@@ -261,7 +261,7 @@ frontend/
 <script src="https://gizmo-atheneum.github.io/structure/importnamespace/script.js"></script>
 <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.7/babel.min.js"></script>
 
 <!-- Local components -->
 <script type="text/babel" src="services/api.js"></script>
